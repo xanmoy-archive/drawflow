@@ -36,7 +36,7 @@ const rawDocument = {
     "version": "2.8.1"
 }
 function Editor({ onSaveTrigger, fileId, fileData }: { onSaveTrigger: any, fileId: any, fileData: FILE }) {
-    const ref = useRef<EditorJS>();
+    const ref = useRef<EditorJS>(null);
     const updateDocument = useMutation(api.files.updateDocument);
     const [document, setDocument] = useState(rawDocument);
     useEffect(() => {
